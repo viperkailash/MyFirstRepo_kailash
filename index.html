@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Kailash Subedi — Portfolio</title>
+  <meta name="description" content="Kailash Subedi — MIT student and budding photographer in Sydney. Explore skills, projects, blog, and ways to get in touch." />
+  <meta name="theme-color" content="#111827" />
+
+  <!-- Open Graph (social sharing) -->
+  <meta property="og:title" content="Kailash Subedi — Portfolio" />
+  <meta property="og:description" content="MIT student & photographer based in Sydney. Portfolio, projects, and contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/pp3.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/pp3.jpg" type="image/jpeg" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome (optional; remove if not used) -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-u7HnS9V+..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <header class="site-header">
+    <nav class="navbar" role="navigation" aria-label="Primary">
+      <div class="max-width">
+        <div class="logo">
+          <a href="index.html">Portfo<span>lio.</span></a>
+        </div>
+        </button>
+
+        <ul id="primary-menu" class="menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="hobby.html" class="nav-link">Hobby</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contactme.html" class="nav-link">Contact</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="about" id="about">
+      <div class="max-width">
+        <h1 class="title">About me</h1>
+        <div class="about-content">
+          <div class="column left">
+            <img src="images/pp3.jpg" alt="Portrait of Kailash Subedi" />
+          </div>
+          <div class="column right">
+            <div class="text">I'm Kailash Subedi</div>
+            <p>
+              Hi, I am Kailash Subedi, originally from Nepal and currently based in Sydney.
+              I’m studying a Master of Information Technology and I’m also a learning photographer.
+              I enjoy exploring new places, making new friends, and I love riding bikes.
+            </p>
+            <a href="Kailash-Subedi-CV.pdf" class="btn">Download CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>Kailash Subedi</h3>
+      <p>MIT Student & Photographer based in Sydney. Passionate about technology, creativity, and connection.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contactme.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-socials">
+      <h4>Follow Me</h4>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Kailash Subedi. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+  <!-- Scripts -->
+  <script defer>
+    // current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // mobile menu toggle
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.getElementById('primary-menu');
+
+    toggle?.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      menu.classList.toggle('open');
+    });
+  </script>
+  <script src="script.js" defer></script>
+</body>
+</html>

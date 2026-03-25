@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Design | My Portfolio</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="service-style.css" />
+
+  <!-- Font Awesome for icons (hamburger, socials, checks, etc.) -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-+XbJm5c0bqz3Qm8SxqvJ6Kkqg3m3bq1W5v2Zgqg4sXc0o2y6r8c7y8d2wWZQe7YQmJkH3xk4kqvXw7Qd8y2m5w=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar" role="navigation" aria-label="Primary">
+    <div class="max-width">
+      <div class="logo"><a href="index.html">Portfo<span>lio.</span></a></div>
+
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="primary-menu">
+        <i class="fas fa-bars" style="color: red;"></i>
+      </button>
+
+      <ul id="primary-menu" class="menu">
+        <li><a href="index.html" class="menu-btn">Home</a></li>
+        <li><a href="skills.html" class="menu-btn">Skills</a></li>
+        <li><a href="blog.html" class="menu-btn">Blog</a></li>
+        <li><a href="hobby.html" class="menu-btn">Hobby</a></li>
+        <li><a href="projects.html" class="menu-btn">Projects</a></li>
+        <li><a href="contactme.html" class="menu-btn">Contact</a></li>
+        <li><a href="services.html" class="menu-btn">Services</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="service-hero">
+    <div class="max-width service-detail-top">
+      <h1>Web Design</h1>
+      <p class="subtitle">Beautiful, functional websites built for speed, accessibility, and conversion.</p>
+    </div>
+  </header>
+
+  <!-- SERVICE DETAIL -->
+  <main>
+    <section class="service-detail">
+      <div class="max-width service-grid">
+        <div class="service-media">
+          <img src="https://img.icons8.com/color/200/000000/web-design.png" alt="Web Design" />
+        </div>
+
+        <div class="service-copy">
+          <h2>Beautiful, Functional Websites</h2>
+          <p>
+            I design elegant, responsive websites that combine creativity and usability.
+            Each layout is tailored to reflect your vision while ensuring easy navigation,
+            fast performance, and mobile-first accessibility across devices.
+          </p>
+
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-circle-check"></i> Responsive layouts for mobile, tablet, and desktop</li>
+            <li><i class="fa-solid fa-circle-check"></i> Clean, modern UI with accessible color contrast</li>
+            <li><i class="fa-solid fa-circle-check"></i> SEO-ready structure and semantic HTML</li>
+            <li><i class="fa-solid fa-circle-check"></i> Fast-loading assets and best-practice performance</li>
+          </ul>
+
+          <div class="cta-row">
+            <a class="btn primary" href="contactme.html">Get a Quote</a>
+            <a class="btn ghost" href="projects.html">View Portfolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT YOU GET -->
+    <section class="what-you-get">
+      <div class="max-width cards">
+        <article class="card">
+          <div class="card-icon"><i class="fa-solid fa-swatchbook"></i></div>
+          <h3>Custom Design</h3>
+          <p>Brand-aligned UI, clear typography, and a layout that feels uniquely yours.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Clean Code</h3>
+          <p>Semantic, maintainable HTML/CSS/JS that’s easy to iterate and scale.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Performance</h3>
+          <p>Optimized assets, lazy-loading media, and Lighthouse-friendly builds.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon"><i class="fa-solid fa-lock"></i></div>
+          <h3>Best Practices</h3>
+          <p>Accessibility, security-minded defaults, and SEO fundamentals baked in.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="tech-stack">
+      <div class="max-width">
+        <h2>Tech I Use</h2>
+        <ul class="tech-list">
+          <li>HTML5</li>
+          <li>CSS3 / Tailwind</li>
+          <li>JavaScript / React</li>
+          <li>Figma</li>
+          <li>Git / GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="pricing">
+      <div class="max-width cards">
+        <article class="card price-card">
+          <h3>Starter</h3>
+          <p class="price">$299</p>
+          <ul>
+            <li>1–2 pages</li>
+            <li>Mobile responsive</li>
+            <li>Basic SEO</li>
+            <li>1 revision</li>
+          </ul>
+          <a href="contactme.html" class="btn primary">Choose Starter</a>
+        </article>
+
+        <article class="card price-card featured">
+          <div class="badge">Popular</div>
+          <h3>Professional</h3>
+          <p class="price">$699</p>
+          <ul>
+            <li>Up to 5 pages</li>
+            <li>Custom components</li>
+            <li>SEO + Performance pass</li>
+            <li>2 revisions</li>
+          </ul>
+          <a href="contactme.html" class="btn primary">Choose Pro</a>
+        </article>
+
+        <article class="card price-card">
+          <h3>Business</h3>
+          <p class="price">$1299</p>
+          <ul>
+            <li>Up to 10 pages</li>
+            <li>Blog/Portfolio templates</li>
+            <li>Advanced SEO</li>
+            <li>3 revisions</li>
+          </ul>
+          <a href="contactme.html" class="btn primary">Choose Business</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process">
+      <div class="max-width timeline">
+        <h2>How It Works</h2>
+        <ol>
+          <li><strong>Discovery:</strong> We clarify goals, audience, and style.</li>
+          <li><strong>Design:</strong> Low-fidelity wireframes to high-fidelity mockups.</li>
+          <li><strong>Build:</strong> Responsive implementation and integrations.</li>
+          <li><strong>Launch:</strong> Final QA, performance checks, and handover.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-band">
+      <div class="max-width cta-inner">
+        <h2>Ready to start your website?</h2>
+        <p>Tell me about your project and I’ll propose a design plan within 24 hours.</p>
+        <a class="btn contrast" href="contactme.html">Start a Project</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>Your Name</h3>
+        <p>Web Designer & Developer based in Sydney — building fast, accessible, and beautiful web experiences.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contactme.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-socials">
+        <h4>Follow</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Your Name. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile nav toggle
+    const toggle = document.querySelector('.menu-btn');
+    const menu = document.getElementById('primary-menu');
+    toggle?.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      menu.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
